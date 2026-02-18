@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/578136580_3582075261_223132457.mp4'
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/4289506393_1330664016_4198223032.mp4'
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/4289506393_1839128356_2078189060.mp4'
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/4289506393_82904138_3298064694.mp4'
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/4289506393_1839128356_2514106831.mp4'
+file 'file:C:/Users/User/Desktop/Coding/shell-script/media/videos/test_labels/480p15/partial_movie_files/TestLabelMove/4289506393_2408024828_3581261554.mp4'
